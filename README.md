@@ -39,6 +39,16 @@ An offline-first Android notification manager, conversation thread organizer, an
 
 ---
 
+## Screenshots
+
+| **Home & AI Assistant** | **Conversation Threads** | **Thread Details & PDF Export** |
+| :---: | :---: | :---: |
+| <img src="screenshots/root_screen_dark.png" width="250" alt="Home & AI Assistant" /> | <img src="screenshots/chats_screen_dark.png" width="250" alt="Conversation Threads" /> | <img src="screenshots/conversation_detail_dark.png" width="250" alt="Thread Details & PDF Export" /> |
+| **Activity & Insights** | **Monitored Apps Whitelist** | **Edge-to-Edge Light Theme** |
+| <img src="screenshots/insights_screen_dark.png" width="250" alt="Activity & Insights" /> | <img src="screenshots/track_apps_screen_dark.png" width="250" alt="Monitored Apps Whitelist" /> | <img src="screenshots/chats_screen_light.png" width="250" alt="Light Theme Showcase" /> |
+
+---
+
 ## Getting Started
 
 ### Prerequisites

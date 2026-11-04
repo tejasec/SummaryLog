@@ -27,6 +27,7 @@ import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Send
+import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Timer
@@ -54,6 +55,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -91,6 +93,12 @@ fun SummaryLogMainScreen(
     val chatMessages by chatDao.getAllMessages().collectAsState(initial = emptyList())
     val notifications by NotificationRepository.getNotifications(context).collectAsState(initial = emptyList())
     val hasPermission = remember { mutableStateOf(isNotificationAccessGranted(context)) }
+
+    val prefs = remember { context.getSharedPreferences("summarylog_settings", Context.MODE_PRIVATE) }
+    var aiContextLimit by remember {
+        mutableIntStateOf(prefs.getInt("ai_context_limit", GeminiChatHelper.DEFAULT_CONTEXT_LIMIT))
+    }
+    var showAiContextDialog by remember { mutableStateOf(false) }
 
     val lifecycleOwner = LocalLifecycleOwner.current
     DisposableEffect(lifecycleOwner) {
@@ -144,7 +152,7 @@ fun SummaryLogMainScreen(
 
                 try {
                     if (geminiHelper != null) {
-                        geminiHelper.streamQueryWithNotifications(prompt, notifications)
+                        geminiHelper.streamQueryWithNotifications(prompt, notifications, maxContextLimit = aiContextLimit)
                             .collect { chunk ->
                                 accumulatedText += chunk
                                 chatDao.updateMessage(
@@ -155,7 +163,7 @@ fun SummaryLogMainScreen(
                                 }
                             }
                     } else {
-                        val reply = PrototypeChatEngine.generateReply(prompt, notifications)
+                        val reply = PrototypeChatEngine.generateReply(prompt, notifications, maxContextLimit = aiContextLimit)
                         chatDao.updateMessage(
                             ChatMessageEntity(id = assistantMsgId, text = reply, isUser = false)
                         )
@@ -197,7 +205,6 @@ fun SummaryLogMainScreen(
             var showRetentionDialog by remember { mutableStateOf(false) }
             var showRestrictedSettingsDialog by remember { mutableStateOf(false) }
             var showReliabilityDialog by remember { mutableStateOf(false) }
-            val prefs = remember { context.getSharedPreferences("summarylog_settings", Context.MODE_PRIVATE) }
             var retentionDays by remember { mutableStateOf(prefs.getInt("retention_days", 30)) }
             var persistentNotificationEnabled by remember {
                 mutableStateOf(prefs.getBoolean(NotificationCollectorService.PREF_PERSISTENT_NOTIFICATION, false))
@@ -216,6 +223,13 @@ fun SummaryLogMainScreen(
                 )
 
                 Row {
+                    IconButton(onClick = { showAiContextDialog = true }) {
+                        Icon(
+                            imageVector = Icons.Default.AutoAwesome,
+                            contentDescription = "AI context limit settings",
+                            tint = MaterialTheme.colorScheme.primary
+                        )
+                    }
                     IconButton(onClick = { showReliabilityDialog = true }) {
                         Icon(
                             imageVector = Icons.Default.Tune,
@@ -231,6 +245,57 @@ fun SummaryLogMainScreen(
                         )
                     }
                 }
+            }
+
+            if (showAiContextDialog) {
+                AlertDialog(
+                    onDismissRequest = { showAiContextDialog = false },
+                    title = { Text("AI Context Limit") },
+                    text = {
+                        Column {
+                            Text(
+                                "Configure how many notifications are prioritized and analyzed by AI for summaries and questions:",
+                                style = MaterialTheme.typography.bodySmall,
+                                modifier = Modifier.padding(bottom = 8.dp)
+                            )
+                            val options = listOf(
+                                50 to "50 Messages",
+                                100 to "100 Messages",
+                                250 to "250 Messages (Recommended)",
+                                500 to "500 Messages",
+                                750 to "750 Messages",
+                                1000 to "1,000 Messages"
+                            )
+                            options.forEach { (limit, label) ->
+                                Row(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .clickable {
+                                            aiContextLimit = limit
+                                            prefs.edit().putInt("ai_context_limit", limit).apply()
+                                        }
+                                        .padding(vertical = 4.dp),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    RadioButton(
+                                        selected = (aiContextLimit == limit),
+                                        onClick = {
+                                            aiContextLimit = limit
+                                            prefs.edit().putInt("ai_context_limit", limit).apply()
+                                        }
+                                    )
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text(label, style = MaterialTheme.typography.bodyMedium)
+                                }
+                            }
+                        }
+                    },
+                    confirmButton = {
+                        TextButton(onClick = { showAiContextDialog = false }) {
+                            Text("Done")
+                        }
+                    }
+                )
             }
 
             if (showRetentionDialog) {

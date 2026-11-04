@@ -17,12 +17,14 @@ class GeminiChatHelper(apiKey: String) {
 
     fun streamQueryWithNotifications(
         userPrompt: String,
-        notifications: List<NotificationItem>
+        notifications: List<NotificationItem>,
+        maxContextLimit: Int = DEFAULT_CONTEXT_LIMIT
     ): Flow<String> = flow {
-        val notificationContext = if (notifications.isEmpty()) {
+        val prioritized = NotificationPrioritizer.prioritize(userPrompt, notifications, maxContextLimit)
+        val notificationContext = if (prioritized.isEmpty()) {
             "No notifications recorded."
         } else {
-            notifications.take(50).joinToString("\n") { item ->
+            prioritized.joinToString("\n") { item ->
                 "- [${item.appName.uppercase()}] ${item.title}: ${item.text}"
             }
         }
@@ -44,13 +46,15 @@ class GeminiChatHelper(apiKey: String) {
 
     suspend fun queryWithNotifications(
         userPrompt: String,
-        notifications: List<NotificationItem>
+        notifications: List<NotificationItem>,
+        maxContextLimit: Int = DEFAULT_CONTEXT_LIMIT
     ): String = withContext(Dispatchers.IO) {
         try {
-            val notificationContext = if (notifications.isEmpty()) {
+            val prioritized = NotificationPrioritizer.prioritize(userPrompt, notifications, maxContextLimit)
+            val notificationContext = if (prioritized.isEmpty()) {
                 "No notifications recorded."
             } else {
-                notifications.take(50).joinToString("\n") { item ->
+                prioritized.joinToString("\n") { item ->
                     "- [${item.appName.uppercase()}] ${item.title}: ${item.text}"
                 }
             }
@@ -76,5 +80,9 @@ class GeminiChatHelper(apiKey: String) {
         } catch (e: Exception) {
             "Error contacting Gemini: ${e.localizedMessage ?: "Unknown error"}"
         }
+    }
+
+    companion object {
+        const val DEFAULT_CONTEXT_LIMIT = 250
     }
 }

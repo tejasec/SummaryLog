@@ -26,6 +26,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.core.app.NotificationManagerCompat
 import com.ts.summarylog.data.AppDatabase
@@ -175,11 +176,15 @@ fun isLowRamDevice(context: Context): Boolean {
     return am?.isLowRamDevice ?: false
 }
 
-enum class AppTab(val title: String) {
-    HOME("Home"),
-    CONVERSATIONS("Chats"),
-    INSIGHTS("Insights"),
-    MONITORED_APPS("Track Apps"),
+enum class AppTab(
+    val title: String,
+    val icon: ImageVector,
+    val screenshotKey: String = title.lowercase().replace(" ", "_")
+) {
+    HOME("Home", Icons.Default.Home, "root"),
+    CONVERSATIONS("Chats", Icons.Default.Forum, "chats"),
+    INSIGHTS("Insights", Icons.Default.Analytics, "insights"),
+    MONITORED_APPS("Track Apps", Icons.Default.Checklist, "track_apps"),
 }
 
 @Composable
@@ -206,30 +211,14 @@ fun SummaryLogRootScreen() {
                     containerColor = MaterialTheme.colorScheme.surface,
                     contentColor = MaterialTheme.colorScheme.onSurface,
                 ) {
-                    NavigationBarItem(
-                        selected = currentTab == AppTab.HOME,
-                        onClick = { currentTab = AppTab.HOME },
-                        icon = { Icon(Icons.Default.Home, contentDescription = null) },
-                        label = { Text(AppTab.HOME.title) },
-                    )
-                    NavigationBarItem(
-                        selected = currentTab == AppTab.CONVERSATIONS,
-                        onClick = { currentTab = AppTab.CONVERSATIONS },
-                        icon = { Icon(Icons.Default.Forum, contentDescription = null) },
-                        label = { Text(AppTab.CONVERSATIONS.title) },
-                    )
-                    NavigationBarItem(
-                        selected = currentTab == AppTab.INSIGHTS,
-                        onClick = { currentTab = AppTab.INSIGHTS },
-                        icon = { Icon(Icons.Default.Analytics, contentDescription = null) },
-                        label = { Text(AppTab.INSIGHTS.title) },
-                    )
-                    NavigationBarItem(
-                        selected = currentTab == AppTab.MONITORED_APPS,
-                        onClick = { currentTab = AppTab.MONITORED_APPS },
-                        icon = { Icon(Icons.Default.Checklist, contentDescription = null) },
-                        label = { Text(AppTab.MONITORED_APPS.title) },
-                    )
+                    AppTab.entries.forEach { tab ->
+                        NavigationBarItem(
+                            selected = currentTab == tab,
+                            onClick = { currentTab = tab },
+                            icon = { Icon(tab.icon, contentDescription = null) },
+                            label = { Text(tab.title) },
+                        )
+                    }
                 }
             },
         ) { padding ->

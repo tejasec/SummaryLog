@@ -138,6 +138,12 @@ interface NotificationDao {
     @Query("SELECT * FROM notifications ORDER BY timestamp DESC")
     fun getAllNotifications(): Flow<List<NotificationEntity>>
 
+    @Query("SELECT * FROM notifications ORDER BY timestamp DESC LIMIT :limit")
+    fun getRecentNotifications(limit: Int): Flow<List<NotificationEntity>>
+
+    @Query("SELECT * FROM notifications ORDER BY timestamp DESC LIMIT :limit")
+    fun getRecentNotificationsSync(limit: Int): List<NotificationEntity>
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     fun setConversationMeta(meta: ConversationMetaEntity)
 

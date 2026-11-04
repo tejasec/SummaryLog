@@ -17,3 +17,8 @@ local.properties
 *.keystore
 /keystore/
 .kotlin/
+
+
+CLAUDE.md
+
+AGENTS.md

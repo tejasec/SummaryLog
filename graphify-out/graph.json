@@ -9,7 +9,7 @@
       "source_file": "build.gradle.kts",
       "source_location": "L1",
       "id": "build_gradle_kts",
-      "community": 18,
+      "community": 17,
       "norm_label": "build.gradle.kts"
     },
     {
@@ -17,8 +17,8 @@
       "file_type": "code",
       "source_file": "settings.gradle.kts",
       "source_location": "L1",
-      "id": "settings_gradle_kts",
-      "community": 19,
+      "id": "home_tejas_androidstudioprojects_summarylog2_settings_gradle_kts",
+      "community": 18,
       "norm_label": "settings.gradle.kts"
     },
     {
@@ -27,7 +27,7 @@
       "source_file": "app/build.gradle.kts",
       "source_location": "L1",
       "id": "app_build_gradle_kts",
-      "community": 20,
+      "community": 19,
       "norm_label": "build.gradle.kts"
     },
     {
@@ -36,70 +36,115 @@
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
       "source_location": "L1",
       "id": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "community": 3,
+      "community": 4,
       "norm_label": "mainactivity.kt"
     },
     {
       "label": "MainActivity",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L39",
+      "source_location": "L47",
       "id": "summarylog_mainactivity_mainactivity",
-      "community": 3,
+      "community": 1,
       "norm_label": "mainactivity"
     },
     {
       "label": ".onCreate()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L40",
+      "source_location": "L48",
       "id": "summarylog_mainactivity_mainactivity_oncreate",
-      "community": 3,
+      "community": 1,
       "norm_label": ".oncreate()"
     },
     {
       "label": "isNotificationAccessGranted()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L52",
+      "source_location": "L60",
       "id": "summarylog_mainactivity_isnotificationaccessgranted",
-      "community": 3,
+      "community": 4,
       "norm_label": "isnotificationaccessgranted()"
     },
     {
       "label": "openNotificationAccessSettings()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L57",
+      "source_location": "L83",
       "id": "summarylog_mainactivity_opennotificationaccesssettings",
-      "community": 3,
+      "community": 4,
       "norm_label": "opennotificationaccesssettings()"
+    },
+    {
+      "label": "openAppDetailsSettings()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
+      "source_location": "L95",
+      "id": "summarylog_mainactivity_openappdetailssettings",
+      "community": 4,
+      "norm_label": "openappdetailssettings()"
+    },
+    {
+      "label": "isIgnoringBatteryOptimizations()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
+      "source_location": "L112",
+      "id": "summarylog_mainactivity_isignoringbatteryoptimizations",
+      "community": 4,
+      "norm_label": "isignoringbatteryoptimizations()"
+    },
+    {
+      "label": "requestIgnoreBatteryOptimizations()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
+      "source_location": "L125",
+      "id": "summarylog_mainactivity_requestignorebatteryoptimizations",
+      "community": 4,
+      "norm_label": "requestignorebatteryoptimizations()"
+    },
+    {
+      "label": "openOemAutoStartSettings()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
+      "source_location": "L146",
+      "id": "summarylog_mainactivity_openoemautostartsettings",
+      "community": 4,
+      "norm_label": "openoemautostartsettings()"
+    },
+    {
+      "label": "isLowRamDevice()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
+      "source_location": "L174",
+      "id": "summarylog_mainactivity_islowramdevice",
+      "community": 4,
+      "norm_label": "islowramdevice()"
     },
     {
       "label": "AppTab",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L61",
+      "source_location": "L179",
       "id": "summarylog_mainactivity_apptab",
-      "community": 3,
+      "community": 4,
       "norm_label": "apptab"
     },
     {
       "label": "SummaryLogRootScreen()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L68",
+      "source_location": "L190",
       "id": "summarylog_mainactivity_summarylogrootscreen",
-      "community": 3,
+      "community": 1,
       "norm_label": "summarylogrootscreen()"
     },
     {
       "label": "SummaryLogApp()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L134",
+      "source_location": "L240",
       "id": "summarylog_mainactivity_summarylogapp",
-      "community": 3,
+      "community": 1,
       "norm_label": "summarylogapp()"
     },
     {
@@ -107,8 +152,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_notificationrepository_kt",
-      "community": 5,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_notificationrepository_kt",
+      "community": 8,
       "norm_label": "notificationrepository.kt"
     },
     {
@@ -117,7 +162,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
       "source_location": "L8",
       "id": "summarylog_notificationrepository_notificationrepository",
-      "community": 5,
+      "community": 8,
       "norm_label": "notificationrepository"
     },
     {
@@ -126,7 +171,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
       "source_location": "L9",
       "id": "summarylog_notificationrepository_notificationrepository_getnotifications",
-      "community": 5,
+      "community": 8,
       "norm_label": ".getnotifications()"
     },
     {
@@ -142,7 +187,7 @@
       "label": "NotificationCollectorService",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
-      "source_location": "L16",
+      "source_location": "L25",
       "id": "summarylog_notificationcollectorservice_notificationcollectorservice",
       "community": 5,
       "norm_label": "notificationcollectorservice"
@@ -151,36 +196,72 @@
       "label": ".onCreate()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
-      "source_location": "L20",
+      "source_location": "L29",
       "id": "summarylog_notificationcollectorservice_notificationcollectorservice_oncreate",
       "community": 5,
       "norm_label": ".oncreate()"
     },
     {
+      "label": ".onListenerConnected()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
+      "source_location": "L34",
+      "id": "summarylog_notificationcollectorservice_notificationcollectorservice_onlistenerconnected",
+      "community": 5,
+      "norm_label": ".onlistenerconnected()"
+    },
+    {
+      "label": ".onListenerDisconnected()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
+      "source_location": "L43",
+      "id": "summarylog_notificationcollectorservice_notificationcollectorservice_onlistenerdisconnected",
+      "community": 5,
+      "norm_label": ".onlistenerdisconnected()"
+    },
+    {
       "label": ".onNotificationPosted()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
-      "source_location": "L25",
+      "source_location": "L52",
       "id": "summarylog_notificationcollectorservice_notificationcollectorservice_onnotificationposted",
-      "community": 5,
+      "community": 3,
       "norm_label": ".onnotificationposted()"
     },
     {
       "label": ".onDestroy()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
-      "source_location": "L69",
+      "source_location": "L98",
       "id": "summarylog_notificationcollectorservice_notificationcollectorservice_ondestroy",
       "community": 5,
       "norm_label": ".ondestroy()"
+    },
+    {
+      "label": "updateOngoingNotification()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
+      "source_location": "L108",
+      "id": "summarylog_notificationcollectorservice_updateongoingnotification",
+      "community": 5,
+      "norm_label": "updateongoingnotification()"
+    },
+    {
+      "label": "forceRebind()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
+      "source_location": "L157",
+      "id": "summarylog_notificationcollectorservice_forcerebind",
+      "community": 5,
+      "norm_label": "forcerebind()"
     },
     {
       "label": "ChatMessage.kt",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ChatMessage.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_chatmessage_kt",
-      "community": 4,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_chatmessage_kt",
+      "community": 16,
       "norm_label": "chatmessage.kt"
     },
     {
@@ -189,7 +270,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ChatMessage.kt",
       "source_location": "L5",
       "id": "summarylog_chatmessage_chatmessage",
-      "community": 4,
+      "community": 16,
       "norm_label": "chatmessage"
     },
     {
@@ -205,7 +286,7 @@
       "label": "SummaryLogMainScreen()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L81",
+      "source_location": "L84",
       "id": "summarylog_summarylogmainscreen_summarylogmainscreen",
       "community": 4,
       "norm_label": "summarylogmainscreen()"
@@ -214,7 +295,7 @@
       "label": "ResizableSummaryLogsWindow()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L420",
+      "source_location": "L596",
       "id": "summarylog_summarylogmainscreen_resizablesummarylogswindow",
       "community": 4,
       "norm_label": "resizablesummarylogswindow()"
@@ -223,7 +304,7 @@
       "label": "ChatBubble()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L508",
+      "source_location": "L684",
       "id": "summarylog_summarylogmainscreen_chatbubble",
       "community": 4,
       "norm_label": "chatbubble()"
@@ -233,8 +314,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/RoomAnchor.java",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_roomanchor_java",
-      "community": 17,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_roomanchor_java",
+      "community": 20,
       "norm_label": "roomanchor.java"
     },
     {
@@ -242,8 +323,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationItem.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_notificationitem_kt",
-      "community": 5,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_notificationitem_kt",
+      "community": 8,
       "norm_label": "notificationitem.kt"
     },
     {
@@ -252,7 +333,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationItem.kt",
       "source_location": "L3",
       "id": "summarylog_notificationitem_notificationitem",
-      "community": 5,
+      "community": 8,
       "norm_label": "notificationitem"
     },
     {
@@ -260,7 +341,7 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/MarkdownText.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_markdowntext_kt",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_markdowntext_kt",
       "community": 0,
       "norm_label": "markdowntext.kt"
     },
@@ -287,7 +368,7 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/BlinkingCursor.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_blinkingcursor_kt",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_blinkingcursor_kt",
       "community": 0,
       "norm_label": "blinkingcursor.kt"
     },
@@ -305,8 +386,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/CodeBlockView.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_codeblockview_kt",
-      "community": 0,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_codeblockview_kt",
+      "community": 1,
       "norm_label": "codeblockview.kt"
     },
     {
@@ -315,7 +396,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/CodeBlockView.kt",
       "source_location": "L39",
       "id": "ui_codeblockview_codeblockview",
-      "community": 0,
+      "community": 1,
       "norm_label": "codeblockview()"
     },
     {
@@ -323,7 +404,7 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_richmarkdowncontent_kt",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_richmarkdowncontent_kt",
       "community": 0,
       "norm_label": "richmarkdowncontent.kt"
     },
@@ -368,8 +449,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/ClearChatConfirmationDialog.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_clearchatconfirmationdialog_kt",
-      "community": 4,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_clearchatconfirmationdialog_kt",
+      "community": 0,
       "norm_label": "clearchatconfirmationdialog.kt"
     },
     {
@@ -378,7 +459,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/ClearChatConfirmationDialog.kt",
       "source_location": "L15",
       "id": "ui_clearchatconfirmationdialog_clearchatconfirmationdialog",
-      "community": 4,
+      "community": 0,
       "norm_label": "clearchatconfirmationdialog()"
     },
     {
@@ -386,8 +467,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/ChatSectionHeader.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_chatsectionheader_kt",
-      "community": 4,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_chatsectionheader_kt",
+      "community": 0,
       "norm_label": "chatsectionheader.kt"
     },
     {
@@ -396,7 +477,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/ChatSectionHeader.kt",
       "source_location": "L26",
       "id": "ui_chatsectionheader_chatsectionheader",
-      "community": 4,
+      "community": 0,
       "norm_label": "chatsectionheader()"
     },
     {
@@ -404,7 +485,7 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/theme/Color.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_theme_color_kt",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_theme_color_kt",
       "community": 21,
       "norm_label": "color.kt"
     },
@@ -413,8 +494,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/theme/Theme.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_theme_theme_kt",
-      "community": 3,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_theme_theme_kt",
+      "community": 1,
       "norm_label": "theme.kt"
     },
     {
@@ -423,7 +504,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/theme/Theme.kt",
       "source_location": "L43",
       "id": "theme_theme_summarylogtheme",
-      "community": 3,
+      "community": 1,
       "norm_label": "summarylogtheme()"
     },
     {
@@ -431,7 +512,7 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/theme/Type.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_theme_type_kt",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_theme_type_kt",
       "community": 22,
       "norm_label": "type.kt"
     },
@@ -440,8 +521,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_settings_appwhitelistscreen_kt",
-      "community": 9,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_settings_appwhitelistscreen_kt",
+      "community": 10,
       "norm_label": "appwhitelistscreen.kt"
     },
     {
@@ -450,7 +531,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
       "source_location": "L52",
       "id": "settings_appwhitelistscreen_installedappitem",
-      "community": 9,
+      "community": 10,
       "norm_label": "installedappitem"
     },
     {
@@ -459,7 +540,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
       "source_location": "L59",
       "id": "settings_appwhitelistscreen_loadinstalledapps",
-      "community": 9,
+      "community": 10,
       "norm_label": "loadinstalledapps()"
     },
     {
@@ -468,7 +549,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
       "source_location": "L84",
       "id": "settings_appwhitelistscreen_appwhitelistscreen",
-      "community": 9,
+      "community": 10,
       "norm_label": "appwhitelistscreen()"
     },
     {
@@ -476,7 +557,7 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationListScreen.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationlistscreen_kt",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationlistscreen_kt",
       "community": 0,
       "norm_label": "conversationlistscreen.kt"
     },
@@ -503,8 +584,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationdetailscreen_kt",
-      "community": 6,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationdetailscreen_kt",
+      "community": 7,
       "norm_label": "conversationdetailscreen.kt"
     },
     {
@@ -513,7 +594,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
       "source_location": "L49",
       "id": "conversations_conversationdetailscreen_opensourceapp",
-      "community": 6,
+      "community": 7,
       "norm_label": "opensourceapp()"
     },
     {
@@ -522,7 +603,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
       "source_location": "L58",
       "id": "conversations_conversationdetailscreen_conversationdetailscreen",
-      "community": 6,
+      "community": 7,
       "norm_label": "conversationdetailscreen()"
     },
     {
@@ -531,7 +612,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
       "source_location": "L138",
       "id": "conversations_conversationdetailscreen_messagebubbleitem",
-      "community": 6,
+      "community": 7,
       "norm_label": "messagebubbleitem()"
     },
     {
@@ -539,8 +620,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationThreadsContainerScreen.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationthreadscontainerscreen_kt",
-      "community": 6,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationthreadscontainerscreen_kt",
+      "community": 7,
       "norm_label": "conversationthreadscontainerscreen.kt"
     },
     {
@@ -549,7 +630,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationThreadsContainerScreen.kt",
       "source_location": "L16",
       "id": "conversations_conversationthreadscontainerscreen_conversationthreadscontainerscreen",
-      "community": 6,
+      "community": 7,
       "norm_label": "conversationthreadscontainerscreen()"
     },
     {
@@ -557,8 +638,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationFeedScreen.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationfeedscreen_kt",
-      "community": 3,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationfeedscreen_kt",
+      "community": 0,
       "norm_label": "conversationfeedscreen.kt"
     },
     {
@@ -567,7 +648,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationFeedScreen.kt",
       "source_location": "L46",
       "id": "conversations_conversationfeedscreen_conversationfeedscreen",
-      "community": 3,
+      "community": 0,
       "norm_label": "conversationfeedscreen()"
     },
     {
@@ -575,8 +656,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/components/SearchBarView.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_components_searchbarview_kt",
-      "community": 0,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_components_searchbarview_kt",
+      "community": 1,
       "norm_label": "searchbarview.kt"
     },
     {
@@ -585,7 +666,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/components/SearchBarView.kt",
       "source_location": "L23",
       "id": "components_searchbarview_notificationsearchbar",
-      "community": 0,
+      "community": 1,
       "norm_label": "notificationsearchbar()"
     },
     {
@@ -593,7 +674,7 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ui_insights_insightsscreen_kt",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_insights_insightsscreen_kt",
       "community": 0,
       "norm_label": "insightsscreen.kt"
     },
@@ -629,8 +710,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ai/PrototypeChatEngine.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ai_prototypechatengine_kt",
-      "community": 11,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ai_prototypechatengine_kt",
+      "community": 12,
       "norm_label": "prototypechatengine.kt"
     },
     {
@@ -639,7 +720,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ai/PrototypeChatEngine.kt",
       "source_location": "L5",
       "id": "ai_prototypechatengine_prototypechatengine",
-      "community": 11,
+      "community": 12,
       "norm_label": "prototypechatengine"
     },
     {
@@ -648,7 +729,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ai/PrototypeChatEngine.kt",
       "source_location": "L6",
       "id": "ai_prototypechatengine_prototypechatengine_generatereply",
-      "community": 11,
+      "community": 12,
       "norm_label": ".generatereply()"
     },
     {
@@ -656,7 +737,7 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/ai/GeminiChatHelper.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_ai_geminichathelper_kt",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ai_geminichathelper_kt",
       "community": 4,
       "norm_label": "geminichathelper.kt"
     },
@@ -692,8 +773,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "community": 2,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "community": 3,
       "norm_label": "appdatabase.kt"
     },
     {
@@ -702,7 +783,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L17",
       "id": "data_appdatabase_notificationentity",
-      "community": 5,
+      "community": 3,
       "norm_label": "notificationentity"
     },
     {
@@ -711,7 +792,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L36",
       "id": "data_appdatabase_appstat",
-      "community": 2,
+      "community": 3,
       "norm_label": "appstat"
     },
     {
@@ -720,7 +801,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L42",
       "id": "data_appdatabase_monitoredappentity",
-      "community": 9,
+      "community": 3,
       "norm_label": "monitoredappentity"
     },
     {
@@ -729,7 +810,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L49",
       "id": "data_appdatabase_conversationmetaentity",
-      "community": 6,
+      "community": 7,
       "norm_label": "conversationmetaentity"
     },
     {
@@ -738,7 +819,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L55",
       "id": "data_appdatabase_conversationsummary",
-      "community": 2,
+      "community": 3,
       "norm_label": "conversationsummary"
     },
     {
@@ -747,7 +828,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L66",
       "id": "data_appdatabase_notificationdao",
-      "community": 1,
+      "community": 2,
       "norm_label": "notificationdao"
     },
     {
@@ -756,7 +837,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L68",
       "id": "data_appdatabase_notificationdao_insert",
-      "community": 1,
+      "community": 2,
       "norm_label": ".insert()"
     },
     {
@@ -765,7 +846,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L71",
       "id": "data_appdatabase_notificationdao_getconversations",
-      "community": 1,
+      "community": 2,
       "norm_label": ".getconversations()"
     },
     {
@@ -774,7 +855,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L88",
       "id": "data_appdatabase_notificationdao_getconversationthreads",
-      "community": 1,
+      "community": 2,
       "norm_label": ".getconversationthreads()"
     },
     {
@@ -783,7 +864,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L104",
       "id": "data_appdatabase_notificationdao_searchconversationthreads",
-      "community": 1,
+      "community": 2,
       "norm_label": ".searchconversationthreads()"
     },
     {
@@ -792,7 +873,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L123",
       "id": "data_appdatabase_notificationdao_searchallnotifications",
-      "community": 1,
+      "community": 2,
       "norm_label": ".searchallnotifications()"
     },
     {
@@ -801,7 +882,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L131",
       "id": "data_appdatabase_notificationdao_getmessagesforconversation",
-      "community": 1,
+      "community": 2,
       "norm_label": ".getmessagesforconversation()"
     },
     {
@@ -810,7 +891,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L138",
       "id": "data_appdatabase_notificationdao_getallnotifications",
-      "community": 1,
+      "community": 2,
       "norm_label": ".getallnotifications()"
     },
     {
@@ -819,7 +900,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L141",
       "id": "data_appdatabase_notificationdao_setconversationmeta",
-      "community": 1,
+      "community": 2,
       "norm_label": ".setconversationmeta()"
     },
     {
@@ -828,7 +909,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L144",
       "id": "data_appdatabase_notificationdao_markallasread",
-      "community": 1,
+      "community": 2,
       "norm_label": ".markallasread()"
     },
     {
@@ -837,7 +918,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L147",
       "id": "data_appdatabase_notificationdao_markbatchasread",
-      "community": 1,
+      "community": 2,
       "norm_label": ".markbatchasread()"
     },
     {
@@ -846,7 +927,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L150",
       "id": "data_appdatabase_notificationdao_deletebatch",
-      "community": 1,
+      "community": 2,
       "norm_label": ".deletebatch()"
     },
     {
@@ -855,7 +936,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L153",
       "id": "data_appdatabase_notificationdao_deletebyid",
-      "community": 1,
+      "community": 2,
       "norm_label": ".deletebyid()"
     },
     {
@@ -864,7 +945,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L156",
       "id": "data_appdatabase_notificationdao_deleteconversation",
-      "community": 1,
+      "community": 2,
       "norm_label": ".deleteconversation()"
     },
     {
@@ -873,7 +954,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L159",
       "id": "data_appdatabase_notificationdao_deleteolderthan",
-      "community": 1,
+      "community": 2,
       "norm_label": ".deleteolderthan()"
     },
     {
@@ -882,7 +963,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L162",
       "id": "data_appdatabase_notificationdao_clearall",
-      "community": 1,
+      "community": 2,
       "norm_label": ".clearall()"
     },
     {
@@ -891,7 +972,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L165",
       "id": "data_appdatabase_notificationdao_gettotalcount",
-      "community": 1,
+      "community": 2,
       "norm_label": ".gettotalcount()"
     },
     {
@@ -900,7 +981,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L168",
       "id": "data_appdatabase_notificationdao_getcountsince",
-      "community": 1,
+      "community": 2,
       "norm_label": ".getcountsince()"
     },
     {
@@ -909,7 +990,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L171",
       "id": "data_appdatabase_notificationdao_gettopapps",
-      "community": 1,
+      "community": 2,
       "norm_label": ".gettopapps()"
     },
     {
@@ -918,7 +999,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L181",
       "id": "data_appdatabase_monitoredappdao",
-      "community": 2,
+      "community": 6,
       "norm_label": "monitoredappdao"
     },
     {
@@ -927,7 +1008,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L183",
       "id": "data_appdatabase_monitoredappdao_getallmonitoredapps",
-      "community": 2,
+      "community": 6,
       "norm_label": ".getallmonitoredapps()"
     },
     {
@@ -936,7 +1017,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L186",
       "id": "data_appdatabase_monitoredappdao_getmonitoredpackagenames",
-      "community": 2,
+      "community": 6,
       "norm_label": ".getmonitoredpackagenames()"
     },
     {
@@ -945,7 +1026,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L189",
       "id": "data_appdatabase_monitoredappdao_isappmonitored",
-      "community": 2,
+      "community": 6,
       "norm_label": ".isappmonitored()"
     },
     {
@@ -954,7 +1035,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L192",
       "id": "data_appdatabase_monitoredappdao_getmonitoredappscount",
-      "community": 2,
+      "community": 6,
       "norm_label": ".getmonitoredappscount()"
     },
     {
@@ -963,7 +1044,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L195",
       "id": "data_appdatabase_monitoredappdao_setappmonitoring",
-      "community": 2,
+      "community": 6,
       "norm_label": ".setappmonitoring()"
     },
     {
@@ -972,7 +1053,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L198",
       "id": "data_appdatabase_monitoredappdao_setappmonitoringbatch",
-      "community": 2,
+      "community": 6,
       "norm_label": ".setappmonitoringbatch()"
     },
     {
@@ -981,7 +1062,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L201",
       "id": "data_appdatabase_monitoredappdao_insertappsifabsent",
-      "community": 2,
+      "community": 6,
       "norm_label": ".insertappsifabsent()"
     },
     {
@@ -990,7 +1071,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L205",
       "id": "data_appdatabase_chatmessageentity",
-      "community": 2,
+      "community": 3,
       "norm_label": "chatmessageentity"
     },
     {
@@ -999,7 +1080,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L213",
       "id": "data_appdatabase_chatdao",
-      "community": 2,
+      "community": 3,
       "norm_label": "chatdao"
     },
     {
@@ -1008,7 +1089,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L215",
       "id": "data_appdatabase_chatdao_getallmessages",
-      "community": 2,
+      "community": 3,
       "norm_label": ".getallmessages()"
     },
     {
@@ -1017,7 +1098,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L218",
       "id": "data_appdatabase_chatdao_insertmessage",
-      "community": 2,
+      "community": 3,
       "norm_label": ".insertmessage()"
     },
     {
@@ -1026,7 +1107,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L221",
       "id": "data_appdatabase_chatdao_updatemessage",
-      "community": 2,
+      "community": 3,
       "norm_label": ".updatemessage()"
     },
     {
@@ -1035,7 +1116,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L224",
       "id": "data_appdatabase_chatdao_clearchat",
-      "community": 2,
+      "community": 3,
       "norm_label": ".clearchat()"
     },
     {
@@ -1044,7 +1125,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L228",
       "id": "data_appdatabase_appdatabase",
-      "community": 7,
+      "community": 3,
       "norm_label": "appdatabase"
     },
     {
@@ -1053,7 +1134,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L234",
       "id": "data_appdatabase_appdatabase_notificationdao",
-      "community": 7,
+      "community": 3,
       "norm_label": ".notificationdao()"
     },
     {
@@ -1062,7 +1143,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L235",
       "id": "data_appdatabase_appdatabase_monitoredappdao",
-      "community": 7,
+      "community": 3,
       "norm_label": ".monitoredappdao()"
     },
     {
@@ -1071,7 +1152,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L236",
       "id": "data_appdatabase_appdatabase_chatdao",
-      "community": 7,
+      "community": 3,
       "norm_label": ".chatdao()"
     },
     {
@@ -1080,7 +1161,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L242",
       "id": "data_appdatabase_getdatabase",
-      "community": 2,
+      "community": 3,
       "norm_label": "getdatabase()"
     },
     {
@@ -1088,7 +1169,7 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/data/NotificationDao.java",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_data_notificationdao_java",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_notificationdao_java",
       "community": 23,
       "norm_label": "notificationdao.java"
     },
@@ -1097,8 +1178,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/worker/NotificationPruneWorker.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_worker_notificationpruneworker_kt",
-      "community": 10,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_worker_notificationpruneworker_kt",
+      "community": 11,
       "norm_label": "notificationpruneworker.kt"
     },
     {
@@ -1107,7 +1188,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/worker/NotificationPruneWorker.kt",
       "source_location": "L14",
       "id": "worker_notificationpruneworker_notificationpruneworker",
-      "community": 10,
+      "community": 11,
       "norm_label": "notificationpruneworker"
     },
     {
@@ -1116,7 +1197,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/worker/NotificationPruneWorker.kt",
       "source_location": "L19",
       "id": "worker_notificationpruneworker_notificationpruneworker_dowork",
-      "community": 10,
+      "community": 11,
       "norm_label": ".dowork()"
     },
     {
@@ -1125,7 +1206,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/worker/NotificationPruneWorker.kt",
       "source_location": "L35",
       "id": "worker_notificationpruneworker_schedule",
-      "community": 10,
+      "community": 11,
       "norm_label": "schedule()"
     },
     {
@@ -1133,8 +1214,8 @@
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/util/PdfExporter.kt",
       "source_location": "L1",
-      "id": "app_src_main_java_com_ts_summarylog_util_pdfexporter_kt",
-      "community": 12,
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_util_pdfexporter_kt",
+      "community": 13,
       "norm_label": "pdfexporter.kt"
     },
     {
@@ -1143,7 +1224,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/util/PdfExporter.kt",
       "source_location": "L12",
       "id": "util_pdfexporter_pdfexporter",
-      "community": 12,
+      "community": 13,
       "norm_label": "pdfexporter"
     },
     {
@@ -1152,7 +1233,7 @@
       "source_file": "app/src/main/java/com/ts/summarylog/util/PdfExporter.kt",
       "source_location": "L13",
       "id": "util_pdfexporter_pdfexporter_exportconversationtopdf",
-      "community": 12,
+      "community": 13,
       "norm_label": ".exportconversationtopdf()"
     },
     {
@@ -1161,33 +1242,51 @@
       "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
       "source_location": "L1",
       "id": "app_src_main_java_com_ts_summarylog_util_notificationimagehelper_kt",
-      "community": 13,
+      "community": 9,
       "norm_label": "notificationimagehelper.kt"
     },
     {
       "label": "NotificationImageHelper",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
-      "source_location": "L12",
+      "source_location": "L15",
       "id": "util_notificationimagehelper_notificationimagehelper",
-      "community": 13,
+      "community": 9,
       "norm_label": "notificationimagehelper"
     },
     {
       "label": ".extractAndSaveImage()",
       "file_type": "code",
       "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
-      "source_location": "L14",
+      "source_location": "L17",
       "id": "util_notificationimagehelper_notificationimagehelper_extractandsaveimage",
-      "community": 13,
+      "community": 9,
       "norm_label": ".extractandsaveimage()"
+    },
+    {
+      "label": ".extractBitmap()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
+      "source_location": "L34",
+      "id": "util_notificationimagehelper_notificationimagehelper_extractbitmap",
+      "community": 9,
+      "norm_label": ".extractbitmap()"
+    },
+    {
+      "label": ".iconToBitmap()",
+      "file_type": "code",
+      "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
+      "source_location": "L53",
+      "id": "util_notificationimagehelper_notificationimagehelper_icontobitmap",
+      "community": 9,
+      "norm_label": ".icontobitmap()"
     },
     {
       "label": "ExampleUnitTest.kt",
       "file_type": "code",
       "source_file": "app/src/test/java/com/ts/summarylog/ExampleUnitTest.kt",
       "source_location": "L1",
-      "id": "app_src_test_java_com_ts_summarylog_exampleunittest_kt",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_test_java_com_ts_summarylog_exampleunittest_kt",
       "community": 14,
       "norm_label": "exampleunittest.kt"
     },
@@ -1210,11 +1309,101 @@
       "norm_label": ".addition_iscorrect()"
     },
     {
+      "label": "UiScreenshotsTest.kt",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L1",
+      "id": "app_src_test_java_com_ts_summarylog_ui_uiscreenshotstest_kt",
+      "community": 1,
+      "norm_label": "uiscreenshotstest.kt"
+    },
+    {
+      "label": "UiScreenshotsTest",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L40",
+      "id": "ui_uiscreenshotstest_uiscreenshotstest",
+      "community": 1,
+      "norm_label": "uiscreenshotstest"
+    },
+    {
+      "label": ".setupMockData()",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L48",
+      "id": "ui_uiscreenshotstest_uiscreenshotstest_setupmockdata",
+      "community": 3,
+      "norm_label": ".setupmockdata()"
+    },
+    {
+      "label": ".render()",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L162",
+      "id": "ui_uiscreenshotstest_uiscreenshotstest_render",
+      "community": 1,
+      "norm_label": ".render()"
+    },
+    {
+      "label": ".allMenuScreens_light()",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L176",
+      "id": "ui_uiscreenshotstest_uiscreenshotstest_allmenuscreens_light",
+      "community": 1,
+      "norm_label": ".allmenuscreens_light()"
+    },
+    {
+      "label": ".allMenuScreens_dark()",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L194",
+      "id": "ui_uiscreenshotstest_uiscreenshotstest_allmenuscreens_dark",
+      "community": 1,
+      "norm_label": ".allmenuscreens_dark()"
+    },
+    {
+      "label": ".conversationDetailScreen_dark()",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L208",
+      "id": "ui_uiscreenshotstest_uiscreenshotstest_conversationdetailscreen_dark",
+      "community": 1,
+      "norm_label": ".conversationdetailscreen_dark()"
+    },
+    {
+      "label": ".searchBar_light()",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L222",
+      "id": "ui_uiscreenshotstest_uiscreenshotstest_searchbar_light",
+      "community": 1,
+      "norm_label": ".searchbar_light()"
+    },
+    {
+      "label": ".searchBar_dark()",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L240",
+      "id": "ui_uiscreenshotstest_uiscreenshotstest_searchbar_dark",
+      "community": 1,
+      "norm_label": ".searchbar_dark()"
+    },
+    {
+      "label": ".codeBlock_dark()",
+      "file_type": "code",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L258",
+      "id": "ui_uiscreenshotstest_uiscreenshotstest_codeblock_dark",
+      "community": 1,
+      "norm_label": ".codeblock_dark()"
+    },
+    {
       "label": "ExampleInstrumentedTest.kt",
       "file_type": "code",
       "source_file": "app/src/androidTest/java/com/ts/summarylog/ExampleInstrumentedTest.kt",
       "source_location": "L1",
-      "id": "app_src_androidtest_java_com_ts_summarylog_exampleinstrumentedtest_kt",
+      "id": "home_tejas_androidstudioprojects_summarylog2_app_src_androidtest_java_com_ts_summarylog_exampleinstrumentedtest_kt",
       "community": 15,
       "norm_label": "exampleinstrumentedtest.kt"
     },
@@ -1235,195 +1424,6 @@
       "id": "summarylog_exampleinstrumentedtest_exampleinstrumentedtest_useappcontext",
       "community": 15,
       "norm_label": ".useappcontext()"
-    },
-    {
-      "label": "AppDestinations",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L93",
-      "community": 3,
-      "norm_label": "appdestinations",
-      "id": "summarylog_mainactivity_appdestinations"
-    },
-    {
-      "label": "Greeting()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L101",
-      "community": 3,
-      "norm_label": "greeting()",
-      "id": "summarylog_mainactivity_greeting"
-    },
-    {
-      "label": "GreetingPreview()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L109",
-      "community": 3,
-      "norm_label": "greetingpreview()",
-      "id": "summarylog_mainactivity_greetingpreview"
-    },
-    {
-      "label": ".searchNotifications()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L76",
-      "community": 1,
-      "norm_label": ".searchnotifications()",
-      "id": "data_appdatabase_notificationdao_searchnotifications"
-    },
-    {
-      "label": "ChatMessageEntity.java",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatMessageEntity.java",
-      "source_location": "L1",
-      "community": 16,
-      "norm_label": "chatmessageentity.java",
-      "id": "app_src_main_java_com_ts_summarylog_data_chatmessageentity_java"
-    },
-    {
-      "label": "ChatDao.java",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L1",
-      "community": 8,
-      "norm_label": "chatdao.java",
-      "id": "app_src_main_java_com_ts_summarylog_data_chatdao_java"
-    },
-    {
-      "label": "AppDatabase.java",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.java",
-      "source_location": "L1",
-      "community": 7,
-      "norm_label": "appdatabase.java",
-      "id": "app_src_main_java_com_ts_summarylog_data_appdatabase_java"
-    },
-    {
-      "label": "NotificationEntity.java",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/NotificationEntity.java",
-      "source_location": "L1",
-      "community": 24,
-      "norm_label": "notificationentity.java",
-      "id": "app_src_main_java_com_ts_summarylog_data_notificationentity_java"
-    },
-    {
-      "label": "NotificationItem",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
-      "source_location": "L6",
-      "community": 5,
-      "norm_label": "notificationitem",
-      "id": "summarylog_notificationrepository_notificationitem"
-    },
-    {
-      "label": ".addNotification()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
-      "source_location": "L18",
-      "community": 5,
-      "norm_label": ".addnotification()",
-      "id": "summarylog_notificationrepository_notificationrepository_addnotification"
-    },
-    {
-      "label": "RoomAnchor",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/RoomAnchor.java",
-      "source_location": "L3",
-      "community": 17,
-      "norm_label": "roomanchor",
-      "id": "summarylog_roomanchor_roomanchor"
-    },
-    {
-      "label": "ChatMessageEntity",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatMessageEntity.java",
-      "source_location": "L10",
-      "community": 16,
-      "norm_label": "chatmessageentity",
-      "id": "data_chatmessageentity_chatmessageentity"
-    },
-    {
-      "label": ".ChatMessageEntity()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatMessageEntity.java",
-      "source_location": "L19",
-      "community": 16,
-      "norm_label": ".chatmessageentity()",
-      "id": "data_chatmessageentity_chatmessageentity_chatmessageentity"
-    },
-    {
-      "label": "ChatDao",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L12",
-      "community": 8,
-      "norm_label": "chatdao",
-      "id": "data_chatdao_chatdao"
-    },
-    {
-      "label": ".getAllMessages()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L14",
-      "community": 8,
-      "norm_label": ".getallmessages()",
-      "id": "data_chatdao_chatdao_getallmessages"
-    },
-    {
-      "label": ".insertMessage()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L17",
-      "community": 8,
-      "norm_label": ".insertmessage()",
-      "id": "data_chatdao_chatdao_insertmessage"
-    },
-    {
-      "label": ".updateMessage()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L20",
-      "community": 8,
-      "norm_label": ".updatemessage()",
-      "id": "data_chatdao_chatdao_updatemessage"
-    },
-    {
-      "label": ".clearChat()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L23",
-      "community": 8,
-      "norm_label": ".clearchat()",
-      "id": "data_chatdao_chatdao_clearchat"
-    },
-    {
-      "label": "RoomDatabase",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.java",
-      "source_location": "",
-      "community": 7,
-      "norm_label": "roomdatabase",
-      "id": "roomdatabase"
-    },
-    {
-      "label": ".getDatabase()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.java",
-      "source_location": "L14",
-      "community": 7,
-      "norm_label": ".getdatabase()",
-      "id": "data_appdatabase_appdatabase_getdatabase"
-    },
-    {
-      "label": "NotificationLogScreen()",
-      "file_type": "code",
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L66",
-      "community": 3,
-      "norm_label": "notificationlogscreen()",
-      "id": "summarylog_mainactivity_notificationlogscreen"
     }
   ],
   "links": [
@@ -1431,122 +1431,132 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L45",
+      "source_location": "L47",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "target": "summarylog_mainactivity_mainactivity"
+      "target": "summarylog_mainactivity_mainactivity",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L57",
+      "source_location": "L60",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "target": "summarylog_mainactivity_isnotificationaccessgranted"
+      "target": "summarylog_mainactivity_isnotificationaccessgranted",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L62",
+      "source_location": "L83",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "target": "summarylog_mainactivity_opennotificationaccesssettings"
+      "target": "summarylog_mainactivity_opennotificationaccesssettings",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L61",
+      "source_location": "L95",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "target": "summarylog_mainactivity_apptab"
+      "target": "summarylog_mainactivity_openappdetailssettings",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L68",
+      "source_location": "L112",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "target": "summarylog_mainactivity_summarylogrootscreen"
+      "target": "summarylog_mainactivity_isignoringbatteryoptimizations",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L116",
+      "source_location": "L125",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "target": "summarylog_mainactivity_summarylogapp"
+      "target": "summarylog_mainactivity_requestignorebatteryoptimizations",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L149",
+      "source_location": "L146",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "target": "summarylog_mainactivity_appdestinations"
+      "target": "summarylog_mainactivity_openoemautostartsettings",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L158",
+      "source_location": "L174",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "target": "summarylog_mainactivity_greeting"
+      "target": "summarylog_mainactivity_islowramdevice",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L166",
+      "source_location": "L179",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "target": "summarylog_mainactivity_greetingpreview"
+      "target": "summarylog_mainactivity_apptab",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L66",
+      "source_location": "L190",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
-      "target": "summarylog_mainactivity_notificationlogscreen"
+      "target": "summarylog_mainactivity_summarylogrootscreen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
+      "source_location": "L240",
+      "weight": 1.0,
+      "source": "app_src_main_java_com_ts_summarylog_mainactivity_kt",
+      "target": "summarylog_mainactivity_summarylogapp",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L46",
+      "source_location": "L48",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "summarylog_mainactivity_mainactivity",
-      "target": "summarylog_mainactivity_mainactivity_oncreate"
+      "target": "summarylog_mainactivity_mainactivity_oncreate",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L46",
+      "source_location": "L54",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "summarylog_mainactivity_mainactivity_oncreate",
-      "target": "summarylog_mainactivity_summarylogrootscreen"
+      "target": "summarylog_mainactivity_summarylogrootscreen",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -1554,7 +1564,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L50",
+      "source_location": "L53",
       "weight": 1.0,
       "source": "summarylog_mainactivity_mainactivity_oncreate",
       "target": "theme_theme_summarylogtheme"
@@ -1562,21 +1572,10 @@
     {
       "relation": "calls",
       "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L51",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "summarylog_mainactivity_mainactivity_oncreate",
-      "target": "summarylog_mainactivity_summarylogapp"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L61",
+      "source_location": "L93",
       "weight": 1.0,
       "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
       "target": "summarylog_mainactivity_isnotificationaccessgranted"
@@ -1586,11 +1585,11 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L71",
+      "source_location": "L91",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "summarylog_mainactivity_notificationlogscreen",
-      "target": "summarylog_mainactivity_isnotificationaccessgranted"
+      "source": "summarylog_mainactivity_opennotificationaccesssettings",
+      "target": "summarylog_mainactivity_openappdetailssettings",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -1598,7 +1597,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L148",
+      "source_location": "L473",
       "weight": 1.0,
       "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
       "target": "summarylog_mainactivity_opennotificationaccesssettings"
@@ -1608,22 +1607,77 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L90",
+      "source_location": "L140",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "summarylog_mainactivity_notificationlogscreen",
-      "target": "summarylog_mainactivity_opennotificationaccesssettings"
+      "source": "summarylog_mainactivity_requestignorebatteryoptimizations",
+      "target": "summarylog_mainactivity_openappdetailssettings",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L136",
+      "source_location": "L170",
       "weight": 1.0,
-      "confidence_score": 1.0,
+      "source": "summarylog_mainactivity_openoemautostartsettings",
+      "target": "summarylog_mainactivity_openappdetailssettings",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
+      "source_location": "L307",
+      "weight": 1.0,
+      "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
+      "target": "summarylog_mainactivity_openappdetailssettings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
+      "source_location": "L361",
+      "weight": 1.0,
+      "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
+      "target": "summarylog_mainactivity_isignoringbatteryoptimizations"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
+      "source_location": "L376",
+      "weight": 1.0,
+      "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
+      "target": "summarylog_mainactivity_requestignorebatteryoptimizations"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
+      "source_location": "L390",
+      "weight": 1.0,
+      "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
+      "target": "summarylog_mainactivity_openoemautostartsettings"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
+      "source_location": "L242",
+      "weight": 1.0,
       "source": "summarylog_mainactivity_summarylogapp",
-      "target": "summarylog_mainactivity_summarylogrootscreen"
+      "target": "summarylog_mainactivity_summarylogrootscreen",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -1631,7 +1685,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L78",
+      "source_location": "L200",
       "weight": 1.0,
       "source": "summarylog_mainactivity_summarylogrootscreen",
       "target": "conversations_conversationdetailscreen_conversationdetailscreen"
@@ -1642,7 +1696,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L96",
+      "source_location": "L219",
       "weight": 1.0,
       "source": "summarylog_mainactivity_summarylogrootscreen",
       "target": "ui_richmarkdowncontent_text"
@@ -1653,7 +1707,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L121",
+      "source_location": "L227",
       "weight": 1.0,
       "source": "summarylog_mainactivity_summarylogrootscreen",
       "target": "summarylog_summarylogmainscreen_summarylogmainscreen"
@@ -1664,7 +1718,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L122",
+      "source_location": "L228",
       "weight": 1.0,
       "source": "summarylog_mainactivity_summarylogrootscreen",
       "target": "conversations_conversationfeedscreen_conversationfeedscreen"
@@ -1675,7 +1729,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L126",
+      "source_location": "L232",
       "weight": 1.0,
       "source": "summarylog_mainactivity_summarylogrootscreen",
       "target": "insights_insightsscreen_insightsscreen"
@@ -1686,7 +1740,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L127",
+      "source_location": "L233",
       "weight": 1.0,
       "source": "summarylog_mainactivity_summarylogrootscreen",
       "target": "settings_appwhitelistscreen_appwhitelistscreen"
@@ -1696,86 +1750,43 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L65",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L179",
       "weight": 1.0,
-      "source": "summarylog_mainactivity_summarylogapp",
-      "target": "ui_richmarkdowncontent_text"
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_allmenuscreens_light",
+      "target": "summarylog_mainactivity_summarylogrootscreen"
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L75",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L197",
       "weight": 1.0,
-      "source": "summarylog_mainactivity_summarylogapp",
-      "target": "summarylog_summarylogmainscreen_summarylogmainscreen"
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_allmenuscreens_dark",
+      "target": "summarylog_mainactivity_summarylogrootscreen"
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L78",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L211",
       "weight": 1.0,
-      "source": "summarylog_mainactivity_summarylogapp",
-      "target": "conversations_conversationthreadscontainerscreen_conversationthreadscontainerscreen"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L79",
-      "weight": 1.0,
-      "source": "summarylog_mainactivity_summarylogapp",
-      "target": "settings_appwhitelistscreen_appwhitelistscreen"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L142",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "summarylog_mainactivity_summarylogapp",
-      "target": "summarylog_mainactivity_greeting"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L141",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "summarylog_mainactivity_summarylogapp",
-      "target": "summarylog_mainactivity_notificationlogscreen"
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_conversationdetailscreen_dark",
+      "target": "summarylog_mainactivity_summarylogrootscreen"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
-      "source_location": "L14",
+      "source_location": "L8",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_notificationrepository_kt",
-      "target": "summarylog_notificationrepository_notificationrepository"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_notificationrepository_kt",
-      "target": "summarylog_notificationrepository_notificationitem"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_notificationrepository_kt",
+      "target": "summarylog_notificationrepository_notificationrepository",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -1783,26 +1794,16 @@
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
       "source_location": "L9",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "summarylog_notificationrepository_notificationrepository",
-      "target": "summarylog_notificationrepository_notificationrepository_getnotifications"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
-      "source_location": "L18",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "summarylog_notificationrepository_notificationrepository",
-      "target": "summarylog_notificationrepository_notificationrepository_addnotification"
+      "target": "summarylog_notificationrepository_notificationrepository_getnotifications",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/NotificationRepository.kt",
       "source_location": "L13",
       "weight": 1.0,
       "source": "summarylog_notificationrepository_notificationrepository_getnotifications",
@@ -1812,41 +1813,92 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
-      "source_location": "L7",
+      "source_location": "L25",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_notificationcollectorservice_kt",
-      "target": "summarylog_notificationcollectorservice_notificationcollectorservice"
+      "target": "summarylog_notificationcollectorservice_notificationcollectorservice",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
+      "source_location": "L108",
+      "weight": 1.0,
+      "source": "app_src_main_java_com_ts_summarylog_notificationcollectorservice_kt",
+      "target": "summarylog_notificationcollectorservice_updateongoingnotification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
+      "source_location": "L157",
+      "weight": 1.0,
+      "source": "app_src_main_java_com_ts_summarylog_notificationcollectorservice_kt",
+      "target": "summarylog_notificationcollectorservice_forcerebind",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
-      "source_location": "L19",
+      "source_location": "L29",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "summarylog_notificationcollectorservice_notificationcollectorservice",
-      "target": "summarylog_notificationcollectorservice_notificationcollectorservice_oncreate"
+      "target": "summarylog_notificationcollectorservice_notificationcollectorservice_oncreate",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
-      "source_location": "L8",
+      "source_location": "L34",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "summarylog_notificationcollectorservice_notificationcollectorservice",
-      "target": "summarylog_notificationcollectorservice_notificationcollectorservice_onnotificationposted"
+      "target": "summarylog_notificationcollectorservice_notificationcollectorservice_onlistenerconnected",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
-      "source_location": "L64",
+      "source_location": "L43",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "summarylog_notificationcollectorservice_notificationcollectorservice",
-      "target": "summarylog_notificationcollectorservice_notificationcollectorservice_ondestroy"
+      "target": "summarylog_notificationcollectorservice_notificationcollectorservice_onlistenerdisconnected",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "summarylog_notificationcollectorservice_notificationcollectorservice",
+      "target": "summarylog_notificationcollectorservice_notificationcollectorservice_onnotificationposted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "summarylog_notificationcollectorservice_notificationcollectorservice",
+      "target": "summarylog_notificationcollectorservice_notificationcollectorservice_ondestroy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "summarylog_notificationcollectorservice_notificationcollectorservice_onlistenerconnected",
+      "target": "summarylog_notificationcollectorservice_updateongoingnotification",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -1854,21 +1906,10 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
-      "source_location": "L53",
+      "source_location": "L84",
       "weight": 1.0,
       "source": "summarylog_notificationcollectorservice_notificationcollectorservice_onnotificationposted",
       "target": "data_appdatabase_notificationentity"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/NotificationCollectorService.kt",
-      "source_location": "L19",
-      "weight": 1.0,
-      "source": "summarylog_notificationcollectorservice_notificationcollectorservice_onnotificationposted",
-      "target": "summarylog_notificationrepository_notificationitem"
     },
     {
       "relation": "contains",
@@ -1876,9 +1917,61 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ChatMessage.kt",
       "source_location": "L5",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_chatmessage_kt",
-      "target": "summarylog_chatmessage_chatmessage"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_chatmessage_kt",
+      "target": "summarylog_chatmessage_chatmessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "app_src_main_java_com_ts_summarylog_summarylogmainscreen_kt",
+      "target": "summarylog_summarylogmainscreen_summarylogmainscreen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
+      "source_location": "L596",
+      "weight": 1.0,
+      "source": "app_src_main_java_com_ts_summarylog_summarylogmainscreen_kt",
+      "target": "summarylog_summarylogmainscreen_resizablesummarylogswindow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
+      "source_location": "L684",
+      "weight": 1.0,
+      "source": "app_src_main_java_com_ts_summarylog_summarylogmainscreen_kt",
+      "target": "summarylog_summarylogmainscreen_chatbubble",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
+      "source_location": "L522",
+      "weight": 1.0,
+      "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
+      "target": "summarylog_summarylogmainscreen_resizablesummarylogswindow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
+      "source_location": "L542",
+      "weight": 1.0,
+      "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
+      "target": "summarylog_summarylogmainscreen_chatbubble",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -1886,70 +1979,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L78",
-      "weight": 1.0,
-      "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
-      "target": "summarylog_chatmessage_chatmessage"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L56",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_summarylogmainscreen_kt",
-      "target": "summarylog_summarylogmainscreen_summarylogmainscreen"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L439",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_summarylogmainscreen_kt",
-      "target": "summarylog_summarylogmainscreen_resizablesummarylogswindow"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L252",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_summarylogmainscreen_kt",
-      "target": "summarylog_summarylogmainscreen_chatbubble"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L365",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
-      "target": "summarylog_summarylogmainscreen_resizablesummarylogswindow"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L202",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
-      "target": "summarylog_summarylogmainscreen_chatbubble"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L94",
+      "source_location": "L118",
       "weight": 1.0,
       "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
       "target": "ai_geminichathelper_geminichathelper"
@@ -1960,7 +1990,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L108",
+      "source_location": "L132",
       "weight": 1.0,
       "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
       "target": "data_appdatabase_chatmessageentity"
@@ -1971,7 +2001,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L181",
+      "source_location": "L213",
       "weight": 1.0,
       "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
       "target": "ui_richmarkdowncontent_text"
@@ -1982,7 +2012,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L239",
+      "source_location": "L524",
       "weight": 1.0,
       "source": "summarylog_summarylogmainscreen_summarylogmainscreen",
       "target": "ui_chatsectionheader_chatsectionheader"
@@ -1993,31 +2023,10 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L323",
+      "source_location": "L710",
       "weight": 1.0,
       "source": "summarylog_summarylogmainscreen_chatbubble",
       "target": "ui_richmarkdowncontent_richmarkdowncontent"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/SummaryLogMainScreen.kt",
-      "source_location": "L295",
-      "weight": 1.0,
-      "source": "summarylog_summarylogmainscreen_chatbubble",
-      "target": "ui_markdowntext_markdowntext"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/RoomAnchor.java",
-      "source_location": "L3",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_roomanchor_java",
-      "target": "summarylog_roomanchor_roomanchor"
     },
     {
       "relation": "contains",
@@ -2025,9 +2034,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/NotificationItem.kt",
       "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_notificationitem_kt",
-      "target": "summarylog_notificationitem_notificationitem"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_notificationitem_kt",
+      "target": "summarylog_notificationitem_notificationitem",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2035,9 +2044,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/MarkdownText.kt",
       "source_location": "L17",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_markdowntext_kt",
-      "target": "ui_markdowntext_markdowntext"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_markdowntext_kt",
+      "target": "ui_markdowntext_markdowntext",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2045,9 +2054,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/MarkdownText.kt",
       "source_location": "L74",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_markdowntext_kt",
-      "target": "ui_markdowntext_parseinlinemarkdown"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_markdowntext_kt",
+      "target": "ui_markdowntext_parseinlinemarkdown",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -2056,16 +2065,16 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/MarkdownText.kt",
       "source_location": "L49",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "ui_markdowntext_markdowntext",
-      "target": "ui_markdowntext_parseinlinemarkdown"
+      "target": "ui_markdowntext_parseinlinemarkdown",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/MarkdownText.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/MarkdownText.kt",
       "source_location": "L63",
       "weight": 1.0,
       "source": "ui_markdowntext_markdowntext",
@@ -2076,7 +2085,7 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
       "source_location": "L51",
       "weight": 1.0,
       "source": "ui_richmarkdowncontent_richmarkdowncontent",
@@ -2088,16 +2097,16 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/BlinkingCursor.kt",
       "source_location": "L16",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_blinkingcursor_kt",
-      "target": "ui_blinkingcursor_blinkingcursor"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_blinkingcursor_kt",
+      "target": "ui_blinkingcursor_blinkingcursor",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/BlinkingCursor.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/BlinkingCursor.kt",
       "source_location": "L29",
       "weight": 1.0,
       "source": "ui_blinkingcursor_blinkingcursor",
@@ -2108,7 +2117,7 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
       "source_location": "L53",
       "weight": 1.0,
       "source": "ui_richmarkdowncontent_richmarkdowncontent",
@@ -2120,16 +2129,16 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/CodeBlockView.kt",
       "source_location": "L39",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_codeblockview_kt",
-      "target": "ui_codeblockview_codeblockview"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_codeblockview_kt",
+      "target": "ui_codeblockview_codeblockview",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/CodeBlockView.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/CodeBlockView.kt",
       "source_location": "L64",
       "weight": 1.0,
       "source": "ui_codeblockview_codeblockview",
@@ -2140,10 +2149,21 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
       "source_location": "L58",
       "weight": 1.0,
       "source": "ui_richmarkdowncontent_richmarkdowncontent",
+      "target": "ui_codeblockview_codeblockview"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L264",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_codeblock_dark",
       "target": "ui_codeblockview_codeblockview"
     },
     {
@@ -2152,9 +2172,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
       "source_location": "L12",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_richmarkdowncontent_kt",
-      "target": "ui_richmarkdowncontent_markdownsegment"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_richmarkdowncontent_kt",
+      "target": "ui_richmarkdowncontent_markdownsegment",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2162,9 +2182,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
       "source_location": "L13",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_richmarkdowncontent_kt",
-      "target": "ui_richmarkdowncontent_text"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_richmarkdowncontent_kt",
+      "target": "ui_richmarkdowncontent_text",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2172,9 +2192,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
       "source_location": "L14",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_richmarkdowncontent_kt",
-      "target": "ui_richmarkdowncontent_code"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_richmarkdowncontent_kt",
+      "target": "ui_richmarkdowncontent_code",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2182,9 +2202,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
       "source_location": "L17",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_richmarkdowncontent_kt",
-      "target": "ui_richmarkdowncontent_richmarkdowncontent"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_richmarkdowncontent_kt",
+      "target": "ui_richmarkdowncontent_richmarkdowncontent",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -2193,16 +2213,16 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
       "source_location": "L32",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "ui_richmarkdowncontent_richmarkdowncontent",
-      "target": "ui_richmarkdowncontent_text"
+      "target": "ui_richmarkdowncontent_text",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/ClearChatConfirmationDialog.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/ClearChatConfirmationDialog.kt",
       "source_location": "L31",
       "weight": 1.0,
       "source": "ui_clearchatconfirmationdialog_clearchatconfirmationdialog",
@@ -2213,7 +2233,7 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/ChatSectionHeader.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/ChatSectionHeader.kt",
       "source_location": "L42",
       "weight": 1.0,
       "source": "ui_chatsectionheader_chatsectionheader",
@@ -2224,8 +2244,8 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
-      "source_location": "L114",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
+      "source_location": "L118",
       "weight": 1.0,
       "source": "settings_appwhitelistscreen_appwhitelistscreen",
       "target": "ui_richmarkdowncontent_text"
@@ -2235,8 +2255,8 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationListScreen.kt",
-      "source_location": "L48",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/conversations/ConversationListScreen.kt",
+      "source_location": "L82",
       "weight": 1.0,
       "source": "conversations_conversationlistscreen_conversationlistscreen",
       "target": "ui_richmarkdowncontent_text"
@@ -2246,8 +2266,8 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationListScreen.kt",
-      "source_location": "L93",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/conversations/ConversationListScreen.kt",
+      "source_location": "L138",
       "weight": 1.0,
       "source": "conversations_conversationlistscreen_conversationitemrow",
       "target": "ui_richmarkdowncontent_text"
@@ -2257,8 +2277,8 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
-      "source_location": "L56",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
+      "source_location": "L92",
       "weight": 1.0,
       "source": "conversations_conversationdetailscreen_conversationdetailscreen",
       "target": "ui_richmarkdowncontent_text"
@@ -2268,8 +2288,8 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
-      "source_location": "L103",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
+      "source_location": "L154",
       "weight": 1.0,
       "source": "conversations_conversationdetailscreen_messagebubbleitem",
       "target": "ui_richmarkdowncontent_text"
@@ -2279,7 +2299,7 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationFeedScreen.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/conversations/ConversationFeedScreen.kt",
       "source_location": "L65",
       "weight": 1.0,
       "source": "conversations_conversationfeedscreen_conversationfeedscreen",
@@ -2290,7 +2310,7 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/components/SearchBarView.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/components/SearchBarView.kt",
       "source_location": "L38",
       "weight": 1.0,
       "source": "components_searchbarview_notificationsearchbar",
@@ -2301,7 +2321,7 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
       "source_location": "L52",
       "weight": 1.0,
       "source": "insights_insightsscreen_insightsscreen",
@@ -2312,7 +2332,7 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
       "source_location": "L112",
       "weight": 1.0,
       "source": "insights_insightsscreen_statmetriccard",
@@ -2323,21 +2343,10 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
       "source_location": "L128",
       "weight": 1.0,
       "source": "insights_insightsscreen_topappprogressrow",
-      "target": "ui_richmarkdowncontent_text"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L94",
-      "weight": 1.0,
-      "source": "summarylog_mainactivity_greeting",
       "target": "ui_richmarkdowncontent_text"
     },
     {
@@ -2347,9 +2356,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/RichMarkdownContent.kt",
       "source_location": "L36",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "ui_richmarkdowncontent_richmarkdowncontent",
-      "target": "ui_richmarkdowncontent_code"
+      "target": "ui_richmarkdowncontent_code",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2357,16 +2366,16 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/ClearChatConfirmationDialog.kt",
       "source_location": "L15",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_clearchatconfirmationdialog_kt",
-      "target": "ui_clearchatconfirmationdialog_clearchatconfirmationdialog"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_clearchatconfirmationdialog_kt",
+      "target": "ui_clearchatconfirmationdialog_clearchatconfirmationdialog",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/ChatSectionHeader.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/ChatSectionHeader.kt",
       "source_location": "L81",
       "weight": 1.0,
       "source": "ui_chatsectionheader_chatsectionheader",
@@ -2378,18 +2387,29 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/ChatSectionHeader.kt",
       "source_location": "L26",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_chatsectionheader_kt",
-      "target": "ui_chatsectionheader_chatsectionheader"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_chatsectionheader_kt",
+      "target": "ui_chatsectionheader_chatsectionheader",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/theme/Theme.kt",
-      "source_location": "L36",
+      "source_location": "L43",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_theme_theme_kt",
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_theme_theme_kt",
+      "target": "theme_theme_summarylogtheme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_render",
       "target": "theme_theme_summarylogtheme"
     },
     {
@@ -2397,71 +2417,93 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L169",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L225",
       "weight": 1.0,
-      "source": "summarylog_mainactivity_greetingpreview",
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_searchbar_light",
+      "target": "theme_theme_summarylogtheme"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L243",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_searchbar_dark",
+      "target": "theme_theme_summarylogtheme"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L261",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_codeblock_dark",
       "target": "theme_theme_summarylogtheme"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
-      "source_location": "L50",
+      "source_location": "L52",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_settings_appwhitelistscreen_kt",
-      "target": "settings_appwhitelistscreen_installedappitem"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_settings_appwhitelistscreen_kt",
+      "target": "settings_appwhitelistscreen_installedappitem",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
-      "source_location": "L57",
+      "source_location": "L59",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_settings_appwhitelistscreen_kt",
-      "target": "settings_appwhitelistscreen_loadinstalledapps"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_settings_appwhitelistscreen_kt",
+      "target": "settings_appwhitelistscreen_loadinstalledapps",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
-      "source_location": "L82",
+      "source_location": "L84",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_settings_appwhitelistscreen_kt",
-      "target": "settings_appwhitelistscreen_appwhitelistscreen"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_settings_appwhitelistscreen_kt",
+      "target": "settings_appwhitelistscreen_appwhitelistscreen",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
-      "source_location": "L71",
+      "source_location": "L73",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "settings_appwhitelistscreen_loadinstalledapps",
-      "target": "settings_appwhitelistscreen_installedappitem"
+      "target": "settings_appwhitelistscreen_installedappitem",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
-      "source_location": "L99",
+      "source_location": "L101",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "settings_appwhitelistscreen_appwhitelistscreen",
-      "target": "settings_appwhitelistscreen_loadinstalledapps"
+      "target": "settings_appwhitelistscreen_loadinstalledapps",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
-      "source_location": "L182",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/settings/AppWhitelistScreen.kt",
+      "source_location": "L125",
       "weight": 1.0,
       "source": "settings_appwhitelistscreen_appwhitelistscreen",
       "target": "data_appdatabase_monitoredappentity"
@@ -2470,39 +2512,39 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationListScreen.kt",
-      "source_location": "L37",
+      "source_location": "L47",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationlistscreen_kt",
-      "target": "conversations_conversationlistscreen_conversationlistscreen"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationlistscreen_kt",
+      "target": "conversations_conversationlistscreen_conversationlistscreen",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationListScreen.kt",
-      "source_location": "L69",
+      "source_location": "L113",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationlistscreen_kt",
-      "target": "conversations_conversationlistscreen_conversationitemrow"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationlistscreen_kt",
+      "target": "conversations_conversationlistscreen_conversationitemrow",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationListScreen.kt",
-      "source_location": "L59",
+      "source_location": "L98",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "conversations_conversationlistscreen_conversationlistscreen",
-      "target": "conversations_conversationlistscreen_conversationitemrow"
+      "target": "conversations_conversationlistscreen_conversationitemrow",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationListScreen.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/conversations/ConversationListScreen.kt",
       "source_location": "L70",
       "weight": 1.0,
       "source": "conversations_conversationlistscreen_conversationlistscreen",
@@ -2513,8 +2555,8 @@
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationThreadsContainerScreen.kt",
-      "source_location": "L28",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/conversations/ConversationThreadsContainerScreen.kt",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "conversations_conversationthreadscontainerscreen_conversationthreadscontainerscreen",
       "target": "conversations_conversationlistscreen_conversationlistscreen"
@@ -2525,29 +2567,29 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
       "source_location": "L49",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationdetailscreen_kt",
-      "target": "conversations_conversationdetailscreen_opensourceapp"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationdetailscreen_kt",
+      "target": "conversations_conversationdetailscreen_opensourceapp",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
-      "source_location": "L38",
+      "source_location": "L58",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationdetailscreen_kt",
-      "target": "conversations_conversationdetailscreen_conversationdetailscreen"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationdetailscreen_kt",
+      "target": "conversations_conversationdetailscreen_conversationdetailscreen",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
-      "source_location": "L87",
+      "source_location": "L138",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationdetailscreen_kt",
-      "target": "conversations_conversationdetailscreen_messagebubbleitem"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationdetailscreen_kt",
+      "target": "conversations_conversationdetailscreen_messagebubbleitem",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -2556,28 +2598,28 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
       "source_location": "L106",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "conversations_conversationdetailscreen_conversationdetailscreen",
-      "target": "conversations_conversationdetailscreen_opensourceapp"
+      "target": "conversations_conversationdetailscreen_opensourceapp",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationDetailScreen.kt",
-      "source_location": "L81",
+      "source_location": "L132",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "conversations_conversationdetailscreen_conversationdetailscreen",
-      "target": "conversations_conversationdetailscreen_messagebubbleitem"
+      "target": "conversations_conversationdetailscreen_messagebubbleitem",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationThreadsContainerScreen.kt",
-      "source_location": "L22",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/conversations/ConversationThreadsContainerScreen.kt",
+      "source_location": "L27",
       "weight": 1.0,
       "source": "conversations_conversationthreadscontainerscreen_conversationthreadscontainerscreen",
       "target": "conversations_conversationdetailscreen_conversationdetailscreen"
@@ -2586,18 +2628,18 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationThreadsContainerScreen.kt",
-      "source_location": "L12",
+      "source_location": "L16",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationthreadscontainerscreen_kt",
-      "target": "conversations_conversationthreadscontainerscreen_conversationthreadscontainerscreen"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationthreadscontainerscreen_kt",
+      "target": "conversations_conversationthreadscontainerscreen_conversationthreadscontainerscreen",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
       "context": "call",
       "confidence": "INFERRED",
       "confidence_score": 0.8,
-      "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationThreadsContainerScreen.kt",
+      "source_file": "/home/tejas/AndroidStudioProjects/SummaryLog2/app/src/main/java/com/ts/summarylog/ui/conversations/ConversationThreadsContainerScreen.kt",
       "source_location": "L42",
       "weight": 1.0,
       "source": "conversations_conversationthreadscontainerscreen_conversationthreadscontainerscreen",
@@ -2609,9 +2651,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/conversations/ConversationFeedScreen.kt",
       "source_location": "L46",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_conversations_conversationfeedscreen_kt",
-      "target": "conversations_conversationfeedscreen_conversationfeedscreen"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_conversations_conversationfeedscreen_kt",
+      "target": "conversations_conversationfeedscreen_conversationfeedscreen",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2619,8 +2661,30 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/components/SearchBarView.kt",
       "source_location": "L23",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_components_searchbarview_kt",
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_components_searchbarview_kt",
+      "target": "components_searchbarview_notificationsearchbar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L228",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_searchbar_light",
+      "target": "components_searchbarview_notificationsearchbar"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L246",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_searchbar_dark",
       "target": "components_searchbarview_notificationsearchbar"
     },
     {
@@ -2629,9 +2693,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
       "source_location": "L33",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_insights_insightsscreen_kt",
-      "target": "insights_insightsscreen_insightsscreen"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_insights_insightsscreen_kt",
+      "target": "insights_insightsscreen_insightsscreen",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2639,9 +2703,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
       "source_location": "L104",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_insights_insightsscreen_kt",
-      "target": "insights_insightsscreen_statmetriccard"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_insights_insightsscreen_kt",
+      "target": "insights_insightsscreen_statmetriccard",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2649,9 +2713,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
       "source_location": "L119",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ui_insights_insightsscreen_kt",
-      "target": "insights_insightsscreen_topappprogressrow"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ui_insights_insightsscreen_kt",
+      "target": "insights_insightsscreen_topappprogressrow",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -2660,9 +2724,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
       "source_location": "L66",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "insights_insightsscreen_insightsscreen",
-      "target": "insights_insightsscreen_statmetriccard"
+      "target": "insights_insightsscreen_statmetriccard",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -2671,9 +2735,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ui/insights/InsightsScreen.kt",
       "source_location": "L97",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "insights_insightsscreen_insightsscreen",
-      "target": "insights_insightsscreen_topappprogressrow"
+      "target": "insights_insightsscreen_topappprogressrow",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2681,9 +2745,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ai/PrototypeChatEngine.kt",
       "source_location": "L5",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ai_prototypechatengine_kt",
-      "target": "ai_prototypechatengine_prototypechatengine"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ai_prototypechatengine_kt",
+      "target": "ai_prototypechatengine_prototypechatengine",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -2691,19 +2755,19 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ai/PrototypeChatEngine.kt",
       "source_location": "L6",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "ai_prototypechatengine_prototypechatengine",
-      "target": "ai_prototypechatengine_prototypechatengine_generatereply"
+      "target": "ai_prototypechatengine_prototypechatengine_generatereply",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ai/GeminiChatHelper.kt",
-      "source_location": "L8",
+      "source_location": "L11",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_ai_geminichathelper_kt",
-      "target": "ai_geminichathelper_geminichathelper"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_ai_geminichathelper_kt",
+      "target": "ai_geminichathelper_geminichathelper",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -2711,19 +2775,19 @@
       "source_file": "app/src/main/java/com/ts/summarylog/ai/GeminiChatHelper.kt",
       "source_location": "L18",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "ai_geminichathelper_geminichathelper",
-      "target": "ai_geminichathelper_geminichathelper_streamquerywithnotifications"
+      "target": "ai_geminichathelper_geminichathelper_streamquerywithnotifications",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/ai/GeminiChatHelper.kt",
-      "source_location": "L15",
+      "source_location": "L45",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "ai_geminichathelper_geminichathelper",
-      "target": "ai_geminichathelper_geminichathelper_querywithnotifications"
+      "target": "ai_geminichathelper_geminichathelper_querywithnotifications",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2731,9 +2795,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L17",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_notificationentity"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_notificationentity",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2741,39 +2805,19 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L36",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_appstat"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_appstat",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L33",
+      "source_location": "L42",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_monitoredappentity"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L40",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_conversationmetaentity"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L40",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_conversationsummary"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_monitoredappentity",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2781,69 +2825,111 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L49",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_notificationdao"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_conversationmetaentity",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L85",
+      "source_location": "L55",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_monitoredappdao"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_conversationsummary",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L17",
+      "source_location": "L66",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_chatmessageentity"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_notificationdao",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L25",
+      "source_location": "L181",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_chatdao"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_monitoredappdao",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L40",
+      "source_location": "L205",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_appdatabase"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_chatmessageentity",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L48",
+      "source_location": "L213",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
-      "target": "data_appdatabase_getdatabase"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_chatdao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
+      "source_location": "L228",
+      "weight": 1.0,
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_appdatabase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
+      "source_location": "L242",
+      "weight": 1.0,
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_data_appdatabase_kt",
+      "target": "data_appdatabase_getdatabase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_setupmockdata",
+      "target": "data_appdatabase_notificationentity"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_setupmockdata",
+      "target": "data_appdatabase_monitoredappentity"
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L51",
+      "source_location": "L68",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_insert"
+      "target": "data_appdatabase_notificationdao_insert",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -2851,69 +2937,69 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L71",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_getconversations"
+      "target": "data_appdatabase_notificationdao_getconversations",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L54",
+      "source_location": "L88",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_getconversationthreads"
+      "target": "data_appdatabase_notificationdao_getconversationthreads",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L76",
+      "source_location": "L104",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_searchconversationthreads"
+      "target": "data_appdatabase_notificationdao_searchconversationthreads",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L94",
+      "source_location": "L123",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_searchallnotifications"
+      "target": "data_appdatabase_notificationdao_searchallnotifications",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L65",
+      "source_location": "L131",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_getmessagesforconversation"
+      "target": "data_appdatabase_notificationdao_getmessagesforconversation",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L72",
+      "source_location": "L138",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_getallnotifications"
+      "target": "data_appdatabase_notificationdao_getallnotifications",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L93",
+      "source_location": "L141",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_setconversationmeta"
+      "target": "data_appdatabase_notificationdao_setconversationmeta",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -2921,9 +3007,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L144",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_markallasread"
+      "target": "data_appdatabase_notificationdao_markallasread",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -2931,9 +3017,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L147",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_markbatchasread"
+      "target": "data_appdatabase_notificationdao_markbatchasread",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -2941,49 +3027,49 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L150",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_deletebatch"
+      "target": "data_appdatabase_notificationdao_deletebatch",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L75",
+      "source_location": "L153",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_deletebyid"
+      "target": "data_appdatabase_notificationdao_deletebyid",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L78",
+      "source_location": "L156",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_deleteconversation"
+      "target": "data_appdatabase_notificationdao_deleteconversation",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L102",
+      "source_location": "L159",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_deleteolderthan"
+      "target": "data_appdatabase_notificationdao_deleteolderthan",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L81",
+      "source_location": "L162",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_clearall"
+      "target": "data_appdatabase_notificationdao_clearall",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -2991,9 +3077,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L165",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_gettotalcount"
+      "target": "data_appdatabase_notificationdao_gettotalcount",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -3001,9 +3087,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L168",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_getcountsince"
+      "target": "data_appdatabase_notificationdao_getcountsince",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -3011,69 +3097,59 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L171",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_gettopapps"
+      "target": "data_appdatabase_notificationdao_gettopapps",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L76",
+      "source_location": "L183",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_appdatabase_notificationdao",
-      "target": "data_appdatabase_notificationdao_searchnotifications"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L87",
-      "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_monitoredappdao",
-      "target": "data_appdatabase_monitoredappdao_getallmonitoredapps"
+      "target": "data_appdatabase_monitoredappdao_getallmonitoredapps",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L90",
+      "source_location": "L186",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_monitoredappdao",
-      "target": "data_appdatabase_monitoredappdao_getmonitoredpackagenames"
+      "target": "data_appdatabase_monitoredappdao_getmonitoredpackagenames",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L93",
+      "source_location": "L189",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_monitoredappdao",
-      "target": "data_appdatabase_monitoredappdao_isappmonitored"
+      "target": "data_appdatabase_monitoredappdao_isappmonitored",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L96",
+      "source_location": "L192",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_monitoredappdao",
-      "target": "data_appdatabase_monitoredappdao_getmonitoredappscount"
+      "target": "data_appdatabase_monitoredappdao_getmonitoredappscount",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L99",
+      "source_location": "L195",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_monitoredappdao",
-      "target": "data_appdatabase_monitoredappdao_setappmonitoring"
+      "target": "data_appdatabase_monitoredappdao_setappmonitoring",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -3081,119 +3157,100 @@
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
       "source_location": "L198",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_monitoredappdao",
-      "target": "data_appdatabase_monitoredappdao_setappmonitoringbatch"
+      "target": "data_appdatabase_monitoredappdao_setappmonitoringbatch",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L102",
+      "source_location": "L201",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_monitoredappdao",
-      "target": "data_appdatabase_monitoredappdao_insertappsifabsent"
+      "target": "data_appdatabase_monitoredappdao_insertappsifabsent",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L107",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_setupmockdata",
+      "target": "data_appdatabase_chatmessageentity"
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L27",
+      "source_location": "L215",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_chatdao",
-      "target": "data_appdatabase_chatdao_getallmessages"
+      "target": "data_appdatabase_chatdao_getallmessages",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L30",
+      "source_location": "L218",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_chatdao",
-      "target": "data_appdatabase_chatdao_insertmessage"
+      "target": "data_appdatabase_chatdao_insertmessage",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L33",
+      "source_location": "L221",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_chatdao",
-      "target": "data_appdatabase_chatdao_updatemessage"
+      "target": "data_appdatabase_chatdao_updatemessage",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L36",
+      "source_location": "L224",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_chatdao",
-      "target": "data_appdatabase_chatdao_clearchat"
+      "target": "data_appdatabase_chatdao_clearchat",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L135",
+      "source_location": "L234",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_appdatabase",
-      "target": "data_appdatabase_appdatabase_notificationdao"
+      "target": "data_appdatabase_appdatabase_notificationdao",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L136",
+      "source_location": "L235",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_appdatabase",
-      "target": "data_appdatabase_appdatabase_monitoredappdao"
+      "target": "data_appdatabase_appdatabase_monitoredappdao",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.kt",
-      "source_location": "L42",
+      "source_location": "L236",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "data_appdatabase_appdatabase",
-      "target": "data_appdatabase_appdatabase_chatdao"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.java",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_java",
-      "target": "data_appdatabase_appdatabase"
-    },
-    {
-      "relation": "extends",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.java",
-      "source_location": "L8",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_appdatabase_appdatabase",
-      "target": "roomdatabase"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.java",
-      "source_location": "L14",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_appdatabase_appdatabase",
-      "target": "data_appdatabase_appdatabase_getdatabase"
+      "target": "data_appdatabase_appdatabase_chatdao",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3201,9 +3258,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/worker/NotificationPruneWorker.kt",
       "source_location": "L14",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_worker_notificationpruneworker_kt",
-      "target": "worker_notificationpruneworker_notificationpruneworker"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_worker_notificationpruneworker_kt",
+      "target": "worker_notificationpruneworker_notificationpruneworker",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3211,9 +3268,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/worker/NotificationPruneWorker.kt",
       "source_location": "L35",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_worker_notificationpruneworker_kt",
-      "target": "worker_notificationpruneworker_schedule"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_worker_notificationpruneworker_kt",
+      "target": "worker_notificationpruneworker_schedule",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -3221,9 +3278,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/worker/NotificationPruneWorker.kt",
       "source_location": "L19",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "worker_notificationpruneworker_notificationpruneworker",
-      "target": "worker_notificationpruneworker_notificationpruneworker_dowork"
+      "target": "worker_notificationpruneworker_notificationpruneworker_dowork",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3231,9 +3288,9 @@
       "source_file": "app/src/main/java/com/ts/summarylog/util/PdfExporter.kt",
       "source_location": "L12",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_util_pdfexporter_kt",
-      "target": "util_pdfexporter_pdfexporter"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_main_java_com_ts_summarylog_util_pdfexporter_kt",
+      "target": "util_pdfexporter_pdfexporter",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -3241,29 +3298,71 @@
       "source_file": "app/src/main/java/com/ts/summarylog/util/PdfExporter.kt",
       "source_location": "L13",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "util_pdfexporter_pdfexporter",
-      "target": "util_pdfexporter_pdfexporter_exportconversationtopdf"
+      "target": "util_pdfexporter_pdfexporter_exportconversationtopdf",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
-      "source_location": "L12",
+      "source_location": "L15",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "app_src_main_java_com_ts_summarylog_util_notificationimagehelper_kt",
-      "target": "util_notificationimagehelper_notificationimagehelper"
+      "target": "util_notificationimagehelper_notificationimagehelper",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
-      "source_location": "L14",
+      "source_location": "L17",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "util_notificationimagehelper_notificationimagehelper",
-      "target": "util_notificationimagehelper_notificationimagehelper_extractandsaveimage"
+      "target": "util_notificationimagehelper_notificationimagehelper_extractandsaveimage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "util_notificationimagehelper_notificationimagehelper",
+      "target": "util_notificationimagehelper_notificationimagehelper_extractbitmap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "util_notificationimagehelper_notificationimagehelper",
+      "target": "util_notificationimagehelper_notificationimagehelper_icontobitmap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "util_notificationimagehelper_notificationimagehelper_extractandsaveimage",
+      "target": "util_notificationimagehelper_notificationimagehelper_extractbitmap",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/main/java/com/ts/summarylog/util/NotificationImageHelper.kt",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "util_notificationimagehelper_notificationimagehelper_extractbitmap",
+      "target": "util_notificationimagehelper_notificationimagehelper_icontobitmap",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3271,9 +3370,9 @@
       "source_file": "app/src/test/java/com/ts/summarylog/ExampleUnitTest.kt",
       "source_location": "L12",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_test_java_com_ts_summarylog_exampleunittest_kt",
-      "target": "summarylog_exampleunittest_exampleunittest"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_test_java_com_ts_summarylog_exampleunittest_kt",
+      "target": "summarylog_exampleunittest_exampleunittest",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -3281,9 +3380,132 @@
       "source_file": "app/src/test/java/com/ts/summarylog/ExampleUnitTest.kt",
       "source_location": "L13",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "summarylog_exampleunittest_exampleunittest",
-      "target": "summarylog_exampleunittest_exampleunittest_addition_iscorrect"
+      "target": "summarylog_exampleunittest_exampleunittest_addition_iscorrect",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "app_src_test_java_com_ts_summarylog_ui_uiscreenshotstest_kt",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_setupmockdata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L162",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_render",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L176",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_allmenuscreens_light",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L194",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_allmenuscreens_dark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L208",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_conversationdetailscreen_dark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L222",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_searchbar_light",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L240",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_searchbar_dark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L258",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_codeblock_dark",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L178",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_allmenuscreens_light",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_render",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L196",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_allmenuscreens_dark",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_render",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/test/java/com/ts/summarylog/ui/UiScreenshotsTest.kt",
+      "source_location": "L210",
+      "weight": 1.0,
+      "source": "ui_uiscreenshotstest_uiscreenshotstest_conversationdetailscreen_dark",
+      "target": "ui_uiscreenshotstest_uiscreenshotstest_render",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3291,9 +3513,9 @@
       "source_file": "app/src/androidTest/java/com/ts/summarylog/ExampleInstrumentedTest.kt",
       "source_location": "L16",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_androidtest_java_com_ts_summarylog_exampleinstrumentedtest_kt",
-      "target": "summarylog_exampleinstrumentedtest_exampleinstrumentedtest"
+      "source": "home_tejas_androidstudioprojects_summarylog2_app_src_androidtest_java_com_ts_summarylog_exampleinstrumentedtest_kt",
+      "target": "summarylog_exampleinstrumentedtest_exampleinstrumentedtest",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -3301,102 +3523,11 @@
       "source_file": "app/src/androidTest/java/com/ts/summarylog/ExampleInstrumentedTest.kt",
       "source_location": "L18",
       "weight": 1.0,
-      "confidence_score": 1.0,
       "source": "summarylog_exampleinstrumentedtest_exampleinstrumentedtest",
-      "target": "summarylog_exampleinstrumentedtest_exampleinstrumentedtest_useappcontext"
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/MainActivity.kt",
-      "source_location": "L170",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "summarylog_mainactivity_greetingpreview",
-      "target": "summarylog_mainactivity_greeting"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatMessageEntity.java",
-      "source_location": "L10",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_chatmessageentity_java",
-      "target": "data_chatmessageentity_chatmessageentity"
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L12",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_chatdao_java",
-      "target": "data_chatdao_chatdao"
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/AppDatabase.java",
-      "source_location": "L6",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "app_src_main_java_com_ts_summarylog_data_appdatabase_java",
-      "target": "roomdatabase"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatMessageEntity.java",
-      "source_location": "L34",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_chatmessageentity_chatmessageentity",
-      "target": "data_chatmessageentity_chatmessageentity_chatmessageentity"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L14",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_chatdao_chatdao",
-      "target": "data_chatdao_chatdao_getallmessages"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L17",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_chatdao_chatdao",
-      "target": "data_chatdao_chatdao_insertmessage"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L20",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_chatdao_chatdao",
-      "target": "data_chatdao_chatdao_updatemessage"
-    },
-    {
-      "relation": "method",
-      "confidence": "EXTRACTED",
-      "source_file": "app/src/main/java/com/ts/summarylog/data/ChatDao.java",
-      "source_location": "L23",
-      "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "data_chatdao_chatdao",
-      "target": "data_chatdao_chatdao_clearchat"
+      "target": "summarylog_exampleinstrumentedtest_exampleinstrumentedtest_useappcontext",
+      "confidence_score": 1.0
     }
   ],
-  "hyperedges": []
+  "hyperedges": [],
+  "built_at_commit": "67d17df04a6c89c723924dc111c0a66b1290850e"
 }
