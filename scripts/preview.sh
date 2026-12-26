@@ -8,20 +8,22 @@ echo "🎨 [SummaryLog] Rendering Compose UI screenshots headlessly via Roborazz
 ./gradlew recordRoborazziDebug
 
 echo ""
-echo "✨ Render complete! Generated screenshots in $DIR/screenshots/:"
-ls -lh screenshots/*.png 2>/dev/null || echo "No images found in screenshots/"
+echo "✨ Render complete! Generated screenshots in $DIR/Screenshots/:"
+ls -lh Screenshots/*.png 2>/dev/null || echo "No images found in Screenshots/"
 
 if [ "$1" == "--open" ]; then
     echo "Opening previews with desktop image viewer..."
     SCREENS=(
-        screenshots/root_screen_light.png
-        screenshots/chats_screen_light.png
-        screenshots/insights_screen_light.png
-        screenshots/track_apps_screen_light.png
-        screenshots/root_screen_dark.png
-        screenshots/chats_screen_dark.png
-        screenshots/insights_screen_dark.png
-        screenshots/track_apps_screen_dark.png
+        Screenshots/screenshot_home_light.png
+        Screenshots/screenshot_chats_light.png
+        Screenshots/screenshot_conversation_detail_light.png
+        Screenshots/screenshot_insights_light.png
+        Screenshots/screenshot_track_apps_light.png
+        Screenshots/screenshot_home_dark.png
+        Screenshots/screenshot_chats_dark.png
+        Screenshots/screenshot_conversation_detail_dark.png
+        Screenshots/screenshot_insights_dark.png
+        Screenshots/screenshot_track_apps_dark.png
     )
     if command -v loupe >/dev/null 2>&1; then
         loupe "${SCREENS[@]}" &
@@ -30,6 +32,6 @@ if [ "$1" == "--open" ]; then
     elif command -v feh >/dev/null 2>&1; then
         feh "${SCREENS[@]}" &
     elif command -v xdg-open >/dev/null 2>&1; then
-        xdg-open screenshots/root_screen_light.png &
+        xdg-open Screenshots/screenshot_home_light.png &
     fi
 fi

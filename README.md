@@ -43,9 +43,9 @@ An offline-first Android notification manager, conversation thread organizer, an
 
 | **Home & AI Assistant** | **Conversation Threads** | **Thread Details & PDF Export** |
 | :---: | :---: | :---: |
-| <img src="Screenshots/root_screen_dark.png" width="250" alt="Home & AI Assistant" /> | <img src="Screenshots/chats_screen_dark.png" width="250" alt="Conversation Threads" /> | <img src="Screenshots/conversation_detail_dark.png" width="250" alt="Thread Details & PDF Export" /> |
+| <img src="Screenshots/screenshot_home_dark.png" width="250" alt="Home & AI Assistant" /> | <img src="Screenshots/screenshot_chats_dark.png" width="250" alt="Conversation Threads" /> | <img src="Screenshots/screenshot_conversation_detail_dark.png" width="250" alt="Thread Details & PDF Export" /> |
 | **Activity & Insights** | **Monitored Apps Whitelist** | **Edge-to-Edge Light Theme** |
-| <img src="Screenshots/insights_screen_dark.png" width="250" alt="Activity & Insights" /> | <img src="Screenshots/track_apps_screen_dark.png" width="250" alt="Monitored Apps Whitelist" /> | <img src="Screenshots/chats_screen_light.png" width="250" alt="Light Theme Showcase" /> |
+| <img src="Screenshots/screenshot_insights_dark.png" width="250" alt="Activity & Insights" /> | <img src="Screenshots/screenshot_track_apps_dark.png" width="250" alt="Monitored Apps Whitelist" /> | <img src="Screenshots/screenshot_chats_light.png" width="250" alt="Light Theme Showcase" /> |
 
 ---
 

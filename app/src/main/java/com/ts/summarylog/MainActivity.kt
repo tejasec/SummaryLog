@@ -181,7 +181,7 @@ enum class AppTab(
     val icon: ImageVector,
     val screenshotKey: String = title.lowercase().replace(" ", "_")
 ) {
-    HOME("Home", Icons.Default.Home, "root"),
+    HOME("Home", Icons.Default.Home, "home"),
     CONVERSATIONS("Chats", Icons.Default.Forum, "chats"),
     INSIGHTS("Insights", Icons.Default.Analytics, "insights"),
     MONITORED_APPS("Track Apps", Icons.Default.Checklist, "track_apps"),

@@ -42,6 +42,10 @@ import org.robolectric.annotation.GraphicsMode
 @Config(sdk = [34], qualifiers = "w390dp-h844dp-xhdpi")
 class UiScreenshotsTest {
 
+    companion object {
+        private const val SCREENSHOT_DIR = "../Screenshots"
+    }
+
     @get:Rule
     val composeTestRule = createComposeRule()
 
@@ -54,7 +58,8 @@ class UiScreenshotsTest {
         runBlocking(Dispatchers.IO) {
             db.clearAllTables()
 
-            val now = System.currentTimeMillis()
+            // Deterministic frozen timestamp for pixel-perfect screenshot stability across test runs
+            val now = 1729764000000L
             val dao = db.notificationDao()
 
             // Seed Notifications for Chats & Insights
@@ -183,7 +188,7 @@ class UiScreenshotsTest {
             composeTestRule.waitForIdle()
             Thread.sleep(100)
             composeTestRule.waitForIdle()
-            composeTestRule.onRoot().captureRoboImage("screenshots/${tab.screenshotKey}_screen_light.png")
+            composeTestRule.onRoot().captureRoboImage("$SCREENSHOT_DIR/screenshot_${tab.screenshotKey}_light.png")
         }
     }
 
@@ -201,8 +206,24 @@ class UiScreenshotsTest {
             composeTestRule.waitForIdle()
             Thread.sleep(100)
             composeTestRule.waitForIdle()
-            composeTestRule.onRoot().captureRoboImage("screenshots/${tab.screenshotKey}_screen_dark.png")
+            composeTestRule.onRoot().captureRoboImage("$SCREENSHOT_DIR/screenshot_${tab.screenshotKey}_dark.png")
         }
+    }
+
+    @Test
+    fun conversationDetailScreen_light() {
+        render(darkTheme = false) {
+            SummaryLogRootScreen()
+        }
+        composeTestRule.onNodeWithText(AppTab.CONVERSATIONS.title).performClick()
+        composeTestRule.waitForIdle()
+        Thread.sleep(100)
+        composeTestRule.waitForIdle()
+        composeTestRule.onNodeWithText("Alice Smith").performClick()
+        composeTestRule.waitForIdle()
+        Thread.sleep(100)
+        composeTestRule.waitForIdle()
+        composeTestRule.onRoot().captureRoboImage("$SCREENSHOT_DIR/screenshot_conversation_detail_light.png")
     }
 
     @Test
@@ -216,7 +237,9 @@ class UiScreenshotsTest {
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithText("Alice Smith").performClick()
         composeTestRule.waitForIdle()
-        composeTestRule.onRoot().captureRoboImage("screenshots/conversation_detail_dark.png")
+        Thread.sleep(100)
+        composeTestRule.waitForIdle()
+        composeTestRule.onRoot().captureRoboImage("$SCREENSHOT_DIR/screenshot_conversation_detail_dark.png")
     }
 
     @Test
@@ -234,7 +257,7 @@ class UiScreenshotsTest {
                 }
             }
         }
-        composeTestRule.onRoot().captureRoboImage("screenshots/search_bar_light.png")
+        composeTestRule.onRoot().captureRoboImage("$SCREENSHOT_DIR/component_search_bar_light.png")
     }
 
     @Test
@@ -252,7 +275,7 @@ class UiScreenshotsTest {
                 }
             }
         }
-        composeTestRule.onRoot().captureRoboImage("screenshots/search_bar_dark.png")
+        composeTestRule.onRoot().captureRoboImage("$SCREENSHOT_DIR/component_search_bar_dark.png")
     }
 
     @Test
@@ -269,6 +292,6 @@ class UiScreenshotsTest {
                 }
             }
         }
-        composeTestRule.onRoot().captureRoboImage("screenshots/code_block_dark.png")
+        composeTestRule.onRoot().captureRoboImage("$SCREENSHOT_DIR/component_code_block_dark.png")
     }
 }
